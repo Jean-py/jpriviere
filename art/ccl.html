@@ -1,171 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Jean-Philippe Rivière</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Abril+Fatface&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-
-    <link rel="stylesheet" href="../css/animate.css">
-
-    <link rel="stylesheet" href="../css/owl.carousel.min.css">
-    <link rel="stylesheet" href="../css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="../css/indmagnific-popup.css">
-
-
-    <link rel="stylesheet" href="../css/flaticon.css">
-    <link rel="stylesheet" href="../css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Choreographic Coding Lab · Jean-Philippe Rivière</title>
+  <meta name="description" content="Jean-Philippe Rivière, assistant professor in Human-Computer Interaction at Nantes Université (LS2N).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap">
+  <link rel="stylesheet" href="../css/site.css">
+  <script>
+    // Applique le thème choisi avant l'affichage (évite un flash de la mauvaise couleur)
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#content">Skip to content</a>
 
-<div id="colorlib-page">
-    <a href="#" class="js-colorlib-nav-toggle colorlib-nav-toggle"><i></i></a>
-    <aside id="colorlib-aside" role="complementary" class="js-fullheight">
+  <header class="sidebar">
+    <a class="site-name" href="../index.html">Jean-Philippe Rivière</a>
+    <p class="site-role">Assistant professor in Human-Computer Interaction · Nantes Université</p>
+    <div class="tools">
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light / dark">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+      </button>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    </div>
+    <nav aria-label="Main">
+      <ul class="nav" id="main-nav">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../research.html">Research</a></li>
+        <li><a href="../teaching.html">Teaching</a></li>
+        <li><a href="../publications.html">Publications</a></li>
+        <li><a href="../art.html" aria-current="page">Art</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="sidebar-links">
+      <a href="../images/CV-JP.pdf">CV</a>
+      <a href="https://scholar.google.fr/citations?hl=fr&amp;user=0h8X1JYAAAAJ">Scholar</a>
+      <a href="https://github.com/Jean-py">GitHub</a>
+      <a href="https://orcid.org/0000-0002-3529-1034">ORCID</a>
+      <a href="https://hal.science/search/index/q/*/authIdHal_s/jean-phi-riviere">HAL</a>
+    </div>
+  </header>
 
-        <h1 id="colorlib-logo" class="mb-4 mb-md-5"><a href="../index.html">Jean-Philippe Rivière</a></h1>
-        <nav id="colorlib-main-menu" role="navigation">
-            <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="../teaching.html">Teaching</a></li>
-                <li><a href="../publications.html">Publications</a></li>
-                <li class="colorlib-active"><a href="../art.html">Art</a></li>
-                <li><a href="../contact.html">Contact</a></li>
-            </ul>
-        </nav>
+  <main class="main" id="content">
+    <div class="content">
 
-        <div class="colorlib-footer">
-            <div class="mb-4">
-            </div>
-            <p class="pfooter"><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-                Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | Template from <a style="color: #292929" href="https://colorlib.com">Colorlib.com</a>
-                <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
+      <article class="article">
+      <a class="back" href="../art.html">← Art</a>
+        <span class="eyebrow">Art &amp; research · 2018 – 2019</span>
+        <h1>Choreographic Coding Lab 2018 and 2019</h1>
+        <ul class="tags"><li>Art</li><li>Research</li><li>Motion capture</li><li>Web</li></ul>
+        <p>I had the opportunity to attend the Choreographic Coding Lab (CCL) in 2018 and 2019 in Mainz, Germany. CCLs are international workshops organized by Motion Bank that gather artists, designers and researchers seeking to translate aspects of choreography and dance into digital form. I worked with motion capture data provided by Motion Bank to create self-generated visuals as well as edit motion data in real time.</p>
+        <div class="btn-row">
+          <a class="btn" href="https://github.com/Jean-py/CCL-2019">Code (Frankenstein dance &amp; Graphical dance)</a>
+          <a class="btn" href="https://github.com/Jean-py/CCL-2019/tree/master/hieroglyph/generatedPic">Pictures generated with movements</a>
         </div>
+        <h2>Interactive visualization of movements</h2>
+      <div class="gallery">
+        <a href="../images/ccl/l.png"><img src="../images/ccl/thumbs/l.png" alt="Movement visualization 1" loading="lazy"></a>
+        <a href="../images/ccl/m.png"><img src="../images/ccl/thumbs/m.png" alt="Movement visualization 2" loading="lazy"></a>
+        <a href="../images/ccl/o.png"><img src="../images/ccl/thumbs/o.png" alt="Movement visualization 3" loading="lazy"></a>
+        <a href="../images/ccl/c.jpg"><img src="../images/ccl/thumbs/c.jpg" alt="Movement visualization 4" loading="lazy"></a>
+        <a href="../images/ccl/f.png"><img src="../images/ccl/thumbs/f.png" alt="Movement visualization 5" loading="lazy"></a>
+        <a href="../images/ccl/h.png"><img src="../images/ccl/thumbs/h.png" alt="Movement visualization 6" loading="lazy"></a>
+        <a href="../images/ccl/i.png"><img src="../images/ccl/thumbs/i.png" alt="Movement visualization 7" loading="lazy"></a>
+        <a href="../images/ccl/j.png"><img src="../images/ccl/thumbs/j.png" alt="Movement visualization 8" loading="lazy"></a>
+        <a href="../images/ccl/k.png"><img src="../images/ccl/thumbs/k.png" alt="Movement visualization 9" loading="lazy"></a>
+      </div>
+        <h2>CCL 2018</h2>
+      <div class="gallery">
+        <a href="../images/ccl/ccl3.jpg"><img src="../images/ccl/thumbs/ccl3.jpg" alt="Choreographic Coding Lab 2018 1" loading="lazy"></a>
+        <a href="../images/ccl/ccl4.jpg"><img src="../images/ccl/thumbs/ccl4.jpg" alt="Choreographic Coding Lab 2018 2" loading="lazy"></a>
+        <a href="../images/ccl/ccl5.jpg"><img src="../images/ccl/thumbs/ccl5.jpg" alt="Choreographic Coding Lab 2018 3" loading="lazy"></a>
+        <a href="../images/ccl/ccl18.jpg"><img src="../images/ccl/thumbs/ccl18.jpg" alt="Choreographic Coding Lab 2018 4" loading="lazy"></a>
+        <a href="../images/ccl/ccl2.jpg"><img src="../images/ccl/thumbs/ccl2.jpg" alt="Choreographic Coding Lab 2018 5" loading="lazy"></a>
+      </div>
+      </article>
 
-    </aside> <!-- END COLORLIB-ASIDE -->
-    <div id="colorlib-main">
-        <section class="ftco-section ftco-no-pt ftco-no-pb">
-            <div class="container px-md-0">
-                <div class="row d-flex no-gutters">
-                    <div class="col-lg-12 pb-5 single">
-                        <div class="row">
-                            <!--<div class="img img-single w-100" style="background-image: url(images/work-single.jpg);"></div>-->
-                            <div class="px-5 mt-4">
-                                <h1 class="mb-3">Choreographic Coding Lab 2018 and 2019</h1>
-                                <p>
-                                    I had the opportunity to attend the  Choreographic Coding Lab (CCL) in 2018 and 2019 in Mainz, Germany. CCLs are  international workshops organized by Motion Bank that gather artists, designers, and researchers seeking to translate aspects of choreography and dance into digital form.
-                                    I worked with motion capture data provided by Motion Bank to create self-generated visuals as well as edit motion data in real-time.
-                                </p>
-                                <p>You can find the code of my two projects on my GitHub (Frankenstein dance and Graphical dance) following this <a href="https://github.com/Jean-py/CCL-2019"> Link </a></p>
-                                <p>Pictures generated with movements can be found here<a href="https://github.com/Jean-py/CCL-2019/tree/master/hieroglyph/generatedPic"> Link </a></p>
+    </div>
+    <footer class="footer">© 2026 Jean-Philippe Rivière · This website was redesigned in collaboration with Claude, Anthropic's AI assistant. Many thanks!</footer>
+  </main>
 
-                                <div class="tag-widget post-tag-container mb-5 mt-5">
-                                    <div class="tagcloud">
-                                        <a href="#" class="tag-cloud-link">Art</a>
-                                        <a href="#" class="tag-cloud-link">Research</a>
-                                        <a href="#" class="tag-cloud-link">Motion Capture </a>
-                                        <a href="#" class="tag-cloud-link">Web</a>
-                                    </div>
-                                </div>
-                                <h5>Some Pictures</h5>
-                                <p class="p-title"> Interactive visualization of movements: </p>
-
-                                <section class="ftco-section ftco-no-pt ftco-no-pb">
-                                    <div class="container px-md-0">
-                                        <div class="row d-flex no-gutters">
-                                            <div class="col-md-12 portfolio-wrap">
-                                                <div class="row no-gutters align-items-center">
-                                                    <a href="../images/ccl/l.png" class="col-md-6 img img-center image-popup js-midheight d-flex align-items-center justify-content-center" style="background-image: url(../images/ccl/l.png); width: 10%;">
-                                                        <div class="icon d-flex align-items-center justify-content-center">
-                                                            <span class="fa fa-expand"></span>
-                                                        </div>
-                                                    </a>
-                                                    <a href="../images/ccl/m.png" class="col-md-6 img img-center image-popup  d-flex align-items-center justify-content-center" style="background-image: url(../images/ccl/m.png);">
-                                                        <div class="icon d-flex align-items-center justify-content-center">
-                                                            <span class="fa fa-expand"></span>
-                                                        </div>
-                                                    </a>
-                                                    <a href="../images/ccl/o.png" class="col-md-6 img img-center image-popup js-midheight d-flex align-items-center justify-content-center" style="background-image: url(../images/ccl/o.png);">
-                                                        <div class="icon d-flex align-items-center justify-content-center">
-                                                            <span class="fa fa-expand"></span>
-                                                        </div>
-                                                    </a>
-                                                    <a href="../images/ccl/c.png" class="col-md-6 img img-center image-popup js-midheight d-flex align-items-center justify-content-center" style="background-image: url(../images/ccl/c.png);">
-                                                        <div class="icon d-flex align-items-center justify-content-center">
-                                                            <span class="fa fa-expand"></span>
-                                                        </div>
-                                                    </a>
-                                                    <a href="../images/ccl/e.png" class="col-md-6 img img-center image-popup js-midheight d-flex align-items-center justify-content-center" style="background-image: url(../images/ccl/e.png);">
-                                                    <div class="icon d-flex align-items-center justify-content-center">
-                                                        <span class="fa fa-expand"></span>
-                                                    </div>
-                                                </a>
-                                                    <a href="../images/ccl/f.png" class="col-md-6 img img-center image-popup js-midheight d-flex align-items-center justify-content-center" style="background-image: url(../images/ccl/f.png);">
-                                                        <div class="icon d-flex align-items-center justify-content-center">
-                                                            <span class="fa fa-expand"></span>
-                                                        </div>
-                                                    </a>
-                                                    <a href="../images/ccl/h.png" class="col-md-6 img img-center image-popup js-midheight d-flex align-items-center justify-content-center" style="background-image: url(../images/ccl/h.png);">
-                                                        <div class="icon d-flex align-items-center justify-content-center">
-                                                            <span class="fa fa-expand"></span>
-                                                        </div>
-                                                    </a>
-                                                    <a href="../images/ccl/i.png" class="col-md-6 img img-center image-popup js-midheight d-flex align-items-center justify-content-center" style="background-image: url(../images/ccl/i.png);">
-                                                        <div class="icon d-flex align-items-center justify-content-center">
-                                                            <span class="fa fa-expand"></span>
-                                                        </div>
-                                                    </a><a href="../images/ccl/j.png" class="col-md-6 img img-center image-popup js-midheight d-flex align-items-center justify-content-center" style="background-image: url(../images/ccl/j.png);">
-                                                    <div class="icon d-flex align-items-center justify-content-center">
-                                                        <span class="fa fa-expand"></span>
-                                                    </div>
-                                                </a><a href="../images/ccl/k.png" class="col-md-6 img img-center image-popup js-midheight d-flex align-items-center justify-content-center" style="background-image: url(../images/ccl/k.png);">
-                                                    <div class="icon d-flex align-items-center justify-content-center">
-                                                        <span class="fa fa-expand"></span>
-                                                    </div>
-                                                </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </section>
-                                <br><br>
-                                <p class="p-title"> CCL 2018: </p>
-                                <br><br>
-                                <img class="col-md-6 img " src="../images/ccl/ccl3.jpg" style="width: 40%;">
-                                <img class="col-md-6 img " src="../images/ccl/ccl4.jpg" style="width: 40%;">
-                                <img class="col-md-6 img " src="../images/ccl/ccl5.jpg" style="width: 40%;">
-                                <img class="col-md-6 img " src="../images/ccl/ccl18.png" style="width: 40%;">
-                                <img class="col-md-6 img " src="../images/ccl/ccl2.png" style="width: 40%;">
-
-                            </div>
-                        </div>
-                    </div><!-- END-->
-                </div>
-            </div>
-    </section>
-</div><!-- END COLORLIB-MAIN -->
-</div><!-- END COLORLIB-PAGE -->
-
-<!-- loader -->
-<div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
-
-
-<script src="../js/jquery.min.js"></script>
-<script src="../js/jquery-migrate-3.0.1.min.js"></script>
-<script src="../js/popper.min.js"></script>
-<script src="../js/bootstrap.min.js"></script>
-<script src="../js/jquery.easing.1.3.js"></script>
-<script src="../js/jquery.waypoints.min.js"></script>
-<script src="../js/jquery.stellar.min.js"></script>
-<script src="../js/owl.carousel.min.js"></script>
-<script src="../js/jquery.magnific-popup.min.js"></script>
-<script src="../js/jquery.animateNumber.min.js"></script>
-<script src="../js/scrollax.min.js"></script>
-<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
-<script src="../js/google-map.js"></script>
-<script src="../js/main.js"></script>
-
+  <script src="../js/site.js"></script>
 </body>
 </html>
